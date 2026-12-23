@@ -104,3 +104,9 @@ nav ul.open{max-height:420px;border-bottom:1px solid var(--line)}nav li a{displa
 .legal h2{font-size:22px;margin:36px 0 10px;letter-spacing:-.02em}.legal p,.legal li{color:var(--mut)}.legal ul{padding-left:22px}.legal li{margin:6px 0}
 .legal a:not(.btn){color:var(--cy)}.legal .upd{font-size:14px}.chan{background:var(--card);border:1px solid #2F6E96;border-radius:24px;padding:24px;margin:16px 0}.chan p:last-child{margin-bottom:0}
 .back{color:var(--cy);font-weight:600;text-decoration:none;padding:12px 0}
+
+.plano{display:flex;flex-direction:column;align-items:flex-start}.plano h3{margin:0 0 6px}.plano.destaque{border-color:var(--cy)}
+.preco{margin:8px 0 14px}.preco small,.preco span{display:block;font-size:14px}.preco b{display:block;font-size:38px;color:var(--tx);line-height:1.3}.preco span{color:var(--tx);font-weight:600;font-size:17px}
+.plano ul{margin:0 0 16px;padding-left:20px;font-size:15px}.plano .inc{font-size:14px}.plano .btn{margin-top:auto;align-self:stretch}
+.planos-nota{margin-top:22px;max-width:760px}
+@media(min-width:761px) and (max-width:1040px){.nav>.btn{display:none}nav ul{gap:16px}.lt{display:none}}
